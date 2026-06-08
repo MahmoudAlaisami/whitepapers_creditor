@@ -1,0 +1,187 @@
+/**
+ * Design tokens: reference palette + semantic colors.
+ * - Reference scale (--ref-*): stable names for documentation and one-off use.
+ * - App semantics (--app-*): what components should use; remapped in dark mode.
+ *
+ * Theme: set `data-theme="light"` | `data-theme="dark"` on `<html>`.
+ */
+
+/* -------------------------------------------------------------------------- */
+/* Reference palette (Tailwind-aligned scales for future components)         */
+/* -------------------------------------------------------------------------- */
+
+:root {
+  /* Slate — neutrals */
+  --ref-slate-50: #f8fafc;
+  --ref-slate-100: #f1f5f9;
+  --ref-slate-200: #e2e8f0;
+  --ref-slate-300: #cbd5e1;
+  --ref-slate-400: #94a3b8;
+  --ref-slate-500: #64748b;
+  --ref-slate-600: #475569;
+  --ref-slate-700: #334155;
+  --ref-slate-800: #1e293b;
+  --ref-slate-900: #0f172a;
+  --ref-slate-950: #020617;
+
+  /* Blue — brand / links / focus */
+  --ref-blue-50: #eff6ff;
+  --ref-blue-100: #dbeafe;
+  --ref-blue-200: #bfdbfe;
+  --ref-blue-300: #93c5fd;
+  --ref-blue-400: #60a5fa;
+  --ref-blue-500: #3b82f6;
+  --ref-blue-600: #2563eb;
+  --ref-blue-700: #1d4ed8;
+  --ref-blue-800: #1e40af;
+  --ref-blue-900: #1e3a8a;
+
+  /* Red — danger */
+  --ref-red-50: #fef2f2;
+  --ref-red-100: #fee2e2;
+  --ref-red-200: #fecaca;
+  --ref-red-300: #fca5a5;
+  --ref-red-600: #dc2626;
+  --ref-red-700: #b91c1c;
+  --ref-red-800: #991b1b;
+
+  /* Emerald — success */
+  --ref-emerald-50: #ecfdf5;
+  --ref-emerald-600: #059669;
+  --ref-emerald-700: #047857;
+
+  /* Amber — warning */
+  --ref-amber-50: #fffbeb;
+  --ref-amber-600: #d97706;
+  --ref-amber-700: #b45309;
+
+  /* Violet — secondary accent (future charts, tags) */
+  --ref-violet-50: #f5f3ff;
+  --ref-violet-500: #8b5cf6;
+  --ref-violet-600: #7c3aed;
+  --ref-violet-700: #6d28d9;
+
+  /* Cyan — tertiary (future info states) */
+  --ref-cyan-50: #ecfeff;
+  --ref-cyan-600: #0891b2;
+  --ref-cyan-700: #0e7490;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Semantic tokens — LIGHT (default)                                          */
+/* -------------------------------------------------------------------------- */
+
+:root {
+  --app-bg-page: var(--ref-slate-50);
+  --app-bg-subtle: var(--ref-slate-100);
+  --app-bg-elevated: #ffffff;
+  --app-bg-muted: var(--ref-slate-100);
+  --app-bg-hover: var(--ref-slate-100);
+  --app-bg-active: var(--ref-blue-50);
+
+  --app-border: var(--ref-slate-200);
+  --app-border-muted: var(--ref-slate-100);
+  --app-border-strong: var(--ref-slate-300);
+
+  --app-text-primary: var(--ref-slate-900);
+  --app-text-secondary: var(--ref-slate-600);
+  --app-text-muted: var(--ref-slate-500);
+  --app-text-faint: var(--ref-slate-400);
+  --app-text-inverse: #ffffff;
+  /* Text on solid accent (primary buttons, etc.) */
+  --app-on-accent: #ffffff;
+
+  --app-accent: var(--ref-blue-600);
+  --app-accent-hover: var(--ref-blue-700);
+  --app-accent-muted: var(--ref-blue-50);
+  --app-accent-text: var(--ref-blue-700);
+  --app-accent-text-on-muted: var(--ref-blue-700);
+
+  --app-link: var(--ref-blue-700);
+  --app-link-hover: var(--ref-blue-800);
+
+  --app-focus-ring: rgb(59 130 246 / 22%);
+  --app-focus-border: var(--ref-blue-500);
+
+  --app-shadow-ink: rgb(15 23 42 / 8%);
+  --app-shadow-ink-strong: rgb(15 23 42 / 18%);
+  --app-overlay-scrim: rgb(15 23 42 / 45%);
+
+  --app-danger-bg: var(--ref-red-50);
+  --app-danger-border: var(--ref-red-200);
+  --app-danger-text: var(--ref-red-800);
+
+  --app-success-bg: var(--ref-emerald-50);
+  --app-success-text: var(--ref-emerald-700);
+
+  --app-warning-bg: var(--ref-amber-50);
+  --app-warning-text: var(--ref-amber-700);
+
+  --app-gradient-auth-start: var(--ref-slate-100);
+  --app-gradient-auth-end: var(--ref-slate-200);
+  --app-gradient-avatar-start: var(--ref-blue-500);
+  --app-gradient-avatar-end: var(--ref-blue-700);
+  --app-avatar-fg: #ffffff;
+
+  --app-stat-value: var(--ref-blue-700);
+  --app-code-bg: var(--ref-slate-100);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Semantic tokens — DARK                                                     */
+/* -------------------------------------------------------------------------- */
+
+html[data-theme='dark'] {
+  --app-bg-page: #0b1120;
+  --app-bg-subtle: #111827;
+  --app-bg-elevated: #141c2b;
+  --app-bg-muted: #1e293b;
+  --app-bg-hover: #1e293b;
+  --app-bg-active: rgb(37 99 235 / 18%);
+
+  --app-border: #243045;
+  --app-border-muted: #1a2332;
+  --app-border-strong: #334155;
+
+  --app-text-primary: #f1f5f9;
+  --app-text-secondary: #cbd5e1;
+  --app-text-muted: #94a3b8;
+  --app-text-faint: #64748b;
+  --app-text-inverse: #0f172a;
+  --app-on-accent: #ffffff;
+
+  --app-accent: var(--ref-blue-500);
+  --app-accent-hover: var(--ref-blue-400);
+  --app-accent-muted: rgb(59 130 246 / 16%);
+  --app-accent-text: var(--ref-blue-300);
+  --app-accent-text-on-muted: var(--ref-blue-200);
+
+  --app-link: var(--ref-blue-400);
+  --app-link-hover: var(--ref-blue-300);
+
+  --app-focus-ring: rgb(96 165 250 / 28%);
+  --app-focus-border: var(--ref-blue-400);
+
+  --app-shadow-ink: rgb(0 0 0 / 35%);
+  --app-shadow-ink-strong: rgb(0 0 0 / 55%);
+  --app-overlay-scrim: rgb(0 0 0 / 62%);
+
+  --app-danger-bg: rgb(127 29 29 / 35%);
+  --app-danger-border: rgb(248 113 113 / 35%);
+  --app-danger-text: #fecaca;
+
+  --app-success-bg: rgb(6 78 59 / 35%);
+  --app-success-text: #6ee7b7;
+
+  --app-warning-bg: rgb(120 53 15 / 35%);
+  --app-warning-text: #fcd34d;
+
+  --app-gradient-auth-start: #0f172a;
+  --app-gradient-auth-end: #1e293b;
+  --app-gradient-avatar-start: var(--ref-blue-500);
+  --app-gradient-avatar-end: var(--ref-blue-600);
+  --app-avatar-fg: #ffffff;
+
+  --app-stat-value: var(--ref-blue-400);
+  --app-code-bg: #1e293b;
+}

@@ -1,0 +1,136 @@
+.shell {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: linear-gradient(
+    160deg,
+    var(--app-gradient-auth-start) 0%,
+    var(--app-gradient-auth-end) 100%
+  );
+}
+
+.themeBar {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+}
+
+.card {
+  width: 100%;
+  max-width: 26rem;
+  background: var(--app-bg-elevated);
+  border-radius: 12px;
+  box-shadow:
+    0 1px 3px var(--app-shadow-ink),
+    0 8px 24px var(--app-shadow-ink);
+  border: 1px solid var(--app-border);
+}
+
+.cardInner {
+  padding: 2rem 1.75rem;
+}
+
+.cardInner a {
+  color: var(--app-link);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.cardInner a:hover {
+  color: var(--app-link-hover);
+  text-decoration: underline;
+}
+
+.brand {
+  margin: 0 0 1.25rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--app-text-primary);
+  letter-spacing: -0.02em;
+}
+
+.sub {
+  margin: 0 0 1.5rem;
+  font-size: 0.875rem;
+  color: var(--app-text-muted);
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--app-text-secondary);
+}
+
+.input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--app-border);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: var(--app-text-primary);
+  background: var(--app-bg-elevated);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--app-focus-border);
+  box-shadow: 0 0 0 3px var(--app-focus-ring);
+}
+
+.submit {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.65rem 1rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--app-on-accent);
+  background: var(--app-accent);
+  cursor: pointer;
+}
+
+.submit:hover:not(:disabled) {
+  background: var(--app-accent-hover);
+}
+
+.submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.error {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: var(--app-danger-text);
+  background: var(--app-danger-bg);
+  border: 1px solid var(--app-danger-border);
+}
+
+.hint {
+  margin: 1.25rem 0 0;
+  font-size: 0.75rem;
+  color: var(--app-text-faint);
+  line-height: 1.45;
+}
+
+.hint code {
+  font-size: 0.7rem;
+  word-break: break-all;
+  padding: 0.1rem 0.25rem;
+  border-radius: 4px;
+  background: var(--app-code-bg);
+  color: var(--app-text-secondary);
+}
